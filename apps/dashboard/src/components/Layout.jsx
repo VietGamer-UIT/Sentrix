@@ -285,7 +285,7 @@ function Layout() {
             fontSize: 'var(--font-size-xs)',
           }}>
             Sentrix: AI-Powered Customer Experience Platform<br/>
-            © Copyright 2026 Prep. All rights reserved.
+            © Copyright {new Date().getFullYear()} Sentrix. All rights reserved.
           </footer>
         </main>
       </div>

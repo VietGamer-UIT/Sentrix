@@ -192,7 +192,7 @@ function LandingPage() {
             lineHeight: 2,
           }}>
             Sentrix: AI-Powered Customer Experience Platform<br/>
-            © Copyright 2026 Sentrix. All rights reserved.
+            © Copyright {new Date().getFullYear()} Sentrix. All rights reserved.
           </p>
 
         </div>
